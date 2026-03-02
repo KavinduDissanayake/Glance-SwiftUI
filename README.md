@@ -1,3 +1,5 @@
+![Glance Screenshot](Ss/1771882087999.jpeg)
+
 # Glance
 
 A macOS menu bar camera app — one-click live mirror from the status bar. No recording, no photo capture. Built with SwiftUI and AVFoundation.
